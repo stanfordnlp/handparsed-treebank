@@ -1,0 +1,168 @@
+# sent_id = spanish-imperative-test-001
+# text = Cierra la puerta.
+1	Cierra	cerrar	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	puerta	puerta	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-002
+# text = Cierra la puerta, por favor.
+1	Cierra	cerrar	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	puerta	puerta	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	6	punct	_	_
+5	por	por	ADP	sps00	_	6	case	_	_
+6	favor	favor	NOUN	ncms000	Gender=Masc|Number=Sing	1	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-003
+# text = Siéntate.
+1-2	Siéntate	_	_	_	_	_	_	_	SpaceAfter=No
+1	Sienta	sentar	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	te	tú	PRON	_	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	1	expl:pv	_	_
+3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-004
+# text = Ven aquí.
+1	Ven	venir	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	aquí	aquí	ADV	rg	_	1	advmod	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-005
+# text = Dime la verdad.
+1-2	Dime	_	_	_	_	_	_	_	_
+1	Di	decir	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	me	yo	PRON	_	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	1	obl:arg	_	_
+3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	verdad	verdad	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-006
+# text = Haz la tarea.
+1	Haz	hacer	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	tarea	tarea	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-007
+# text = Abre los ojos.
+1	Abre	abrir	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	3	det	_	_
+3	ojos	ojo	NOUN	ncmp000	Gender=Masc|Number=Plur	1	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-008
+# text = Sal de aquí.
+1	Sal	salir	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	de	de	ADP	sps00	_	3	case	_	_
+3	aquí	aquí	ADV	rg	_	1	advmod	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-009
+# text = Pon la radio.
+1	Pon	poner	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	radio	radio	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-010
+# text = Ten paciencia.
+1	Ten	tener	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	paciencia	paciencia	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-011
+# text = Cállate, por favor.
+1-2	Cállate	_	_	_	_	_	_	_	SpaceAfter=No
+1	Calla	callar	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	te	tú	PRON	_	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	1	expl:pv	_	_
+3	,	,	PUNCT	fc	PunctType=Comm	5	punct	_	_
+4	por	por	ADP	sps00	_	5	case	_	_
+5	favor	favor	NOUN	ncms000	Gender=Masc|Number=Sing	1	obl	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-012
+# text = Pásame el pan.
+1-2	Pásame	_	_	_	_	_	_	_	_
+1	Pasa	pasar	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	me	yo	PRON	_	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	1	obl:arg	_	_
+3	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	pan	pan	NOUN	ncms000	Gender=Masc|Number=Sing	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-013
+# text = Vete a casa.
+1-2	Vete	_	_	_	_	_	_	_	_
+1	Ve	ir	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	te	tú	PRON	_	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	1	expl:pv	_	_
+3	a	a	ADP	sps00	_	4	case	_	_
+4	casa	casa	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-014
+# text = Hazlo tú.
+1-2	Hazlo	_	_	_	_	_	_	_	_
+1	Haz	hacer	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	1	obj	_	_
+3	tú	tú	PRON	pp2csn00	Case=Nom|Number=Sing|Person=2|PronType=Prs	1	nsubj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-015
+# text = Dígame la verdad.
+1-2	Dígame	_	_	_	_	_	_	_	_
+1	Diga	decir	VERB	vmm03s0	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	0	root	_	_
+2	me	yo	PRON	_	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	1	obl:arg	_	_
+3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	verdad	verdad	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-016
+# text = Siéntense aquí.
+1-2	Siéntense	_	_	_	_	_	_	_	_
+1	Sienten	sentar	VERB	vmm03p0	Mood=Imp|Number=Plur|Person=3|VerbForm=Fin	0	root	_	_
+2	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	1	expl:pv	_	_
+3	aquí	aquí	ADV	rg	_	1	advmod	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-017
+# text = Pedro, ven conmigo.
+1	Pedro	Pedro	PROPN	np00000	_	3	vocative	_	SpaceAfter=No
+2	,	,	PUNCT	fc	PunctType=Comm	1	punct	_	_
+3	ven	venir	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+4	conmigo	yo	PRON	pp1cso00	Case=Com|Number=Sing|Person=1|PrepCase=Pre|PronType=Prs	3	obl	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	_
+
+# sent_id = spanish-imperative-test-018
+# text = María cierra la ventana.
+1	María	María	PROPN	np0000p	_	2	nsubj	_	_
+2	cierra	cerrar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	ventana	ventana	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	_
+
+# sent_id = spanish-imperative-test-019
+# text = Sale el tren.
+1	Sale	salir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	tren	tren	NOUN	ncms000	Gender=Masc|Number=Sing	1	nsubj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-020
+# text = Rellene esta solicitud.
+1	Rellene	rellenar	VERB	vmm03s0	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	0	root	_	_
+2	esta	este	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
+3	solicitud	solicitud	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+
+# sent_id = spanish-imperative-test-021
+# text = La ministra afirma que el plan es necesario.
+1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	ministra	ministra	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nsubj	_	_
+3	afirma	afirmar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	que	que	SCONJ	cs	_	8	mark	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	plan	plan	NOUN	ncms000	Gender=Masc|Number=Sing	8	nsubj	_	_
+7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	necesario	necesario	ADJ	aq0ms0	Gender=Masc|Number=Sing	3	ccomp	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	_
+
