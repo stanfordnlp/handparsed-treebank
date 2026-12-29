@@ -164,7 +164,7 @@
 # sent_id = 22
 1-2	What's	_	_	_	_	_	_	_	_
 1	What	what	PRON	WP	PronType=Int	2	nsubj	2:nsubj	_
-2	's	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
+2	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 3	on	on	ADP	IN	_	5	case	5:case	_
 4	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	5	nmod:poss	5:nmod:poss	_
 5	calendar	calendar	NOUN	NN	Number=Sing	2	obl	2:obl:on	_

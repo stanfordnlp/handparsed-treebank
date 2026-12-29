@@ -30,7 +30,7 @@
 9	.	.	PUNCT	.	_	3	punct	3:punct	_
 
 # sent_id = 3
-1	Collision	collision	NOUN	NN	Number=Sing	8	nsubj	8:nsubj	_
+1	Collision	collision	NOUN	NN	Number=Sing	8	nsubj	8:nsubj|11:nsubj	_
 2	of	of	ADP	IN	_	5	case	5:case	_
 3	two	two	NUM	CD	NumForm=Word|NumType=Card	5	nummod	5:nummod	_
 4	underground	underground	ADJ	JJ	Degree=Pos	5	amod	5:amod	_
@@ -40,12 +40,12 @@
 8	kills	kill	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 9	one	one	NUM	CD	NumForm=Word|NumType=Card	8	obj	8:obj	SpaceAfter=No
 10	,	,	PUNCT	,	_	8	punct	8:punct	_
-11	injures	injure	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	dep	8:dep	_
+11	injures	injure	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	conj	8:conj	_
 12	60	60	NUM	CD	NumForm=Digit|NumType=Card	11	obj	11:obj	SpaceAfter=No
 13	.	.	PUNCT	.	_	8	punct	8:punct	_
 
 # sent_id = 4
-1	Japan	Japan	PROPN	NNP	Number=Sing	2	nsubj	2:nsubj	_
+1	Japan	Japan	PROPN	NNP	Number=Sing	2	nsubj	2:nsubj|9:nsubj	_
 2	welcomes	welcome	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 3	UN	UN	PROPN	NNP	Number=Sing	4	compound	4:compound	_
 4	resolution	resolution	NOUN	NN	Number=Sing	2	obj	2:obj	_
@@ -53,7 +53,7 @@
 6	N	N	PROPN	NNP	Number=Sing	7	compound	7:compound	_
 7	Korea	Korea	PROPN	NNP	Number=Sing	4	nmod	4:nmod:on	SpaceAfter=No
 8	,	,	PUNCT	,	_	2	punct	2:punct	_
-9	eyes	eye	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	dep	2:dep	_
+9	eyes	eye	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	2:conj	_
 10	further	further	ADJ	JJ	Degree=Pos	11	amod	11:amod	_
 11	sanction	sanction	NOUN	NN	Number=Sing	9	obj	9:obj	SpaceAfter=No
 12	.	.	PUNCT	.	_	2	punct	2:punct	_
@@ -105,12 +105,12 @@
 9	.	.	PUNCT	.	_	7	punct	7:punct	_
 
 # sent_id = 9
-1	Piniella	Piniella	PROPN	NNP	Number=Sing	2	nsubj	2:nsubj	_
+1	Piniella	Piniella	PROPN	NNP	Number=Sing	2	nsubj	2:nsubj|6:nsubj	_
 2	coming	come	VERB	VBG	VerbForm=Ger	0	root	0:root	_
 3	to	to	ADP	IN	_	4	case	4:case	_
 4	Wrigley	Wrigley	PROPN	NNP	Number=Sing	2	obl	2:obl:to	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	2:punct	_
-6	manage	manage	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	dep	2:dep	_
+6	manage	manage	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	conj	2:conj	_
 7	Cubs	Cubs	PROPN	NNPS	Number=Plur	6	obj	6:obj	SpaceAfter=No
 8	.	.	PUNCT	.	_	2	punct	2:punct	_
 
@@ -214,7 +214,7 @@
 5	.	.	PUNCT	.	_	4	punct	4:punct	_
 
 # sent_id = 21
-1	India	India	PROPN	NNP	Number=Sing	2	dep	2:dep	_
+1	India	India	PROPN	NNP	Number=Sing	2	nsubj	2:nsubj	_
 2	unhappy	unhappy	ADJ	JJ	Degree=Pos	0	root	0:root	_
 3	with	with	ADP	IN	_	4	case	4:case	_
 4	Lanka	Lanka	PROPN	NNP	Number=Sing	2	obl	2:obl:with	_

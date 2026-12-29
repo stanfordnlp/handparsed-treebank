@@ -454,7 +454,7 @@
 
 # sent_id = 47
 1	Mine	my	PRON	PRP	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	nsubj	2:nsubj	_
-2	was	be	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	SpaceAfter=No
+2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	SpaceAfter=No
 3	.	.	PUNCT	.	_	2	punct	2:punct	_
 
 # sent_id = 48

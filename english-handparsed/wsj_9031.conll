@@ -50,7 +50,7 @@
 7	figure	figure	NOUN	NN	Number=Sing	0	root	0:root	_
 8	than	than	SCONJ	IN	_	10	mark	10:mark	_
 9	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	10:nsubj	_
-10	am	be	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	dep	7:dep	SpaceAfter=No
+10	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	dep	7:dep	SpaceAfter=No
 11	.	.	PUNCT	.	_	7	punct	7:punct	_
 
 # sent_id = 5
@@ -116,7 +116,7 @@
 11	assignments	assignment	NOUN	NNS	Number=Plur	8	nmod	8:nmod:with	SpaceAfter=No
 12	,	,	PUNCT	,	_	11	punct	11:punct	_
 13	class	class	NOUN	NN	Number=Sing	14	compound	14:compound	_
-14	schedules	schedule	NOUN	NNS	Number=Plur	11	conj	11:conj	SpaceAfter=No
+14	schedules	schedule	NOUN	NNS	Number=Plur	11	conj	8:nmod:with|11:conj	SpaceAfter=No
 15	,	,	PUNCT	,	_	11	punct	11:punct	_
 16	and	and	CCONJ	CC	_	11	cc	11:cc	_
 17	so	so	ADV	RB	_	18	advmod	18:advmod	_

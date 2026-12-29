@@ -42,7 +42,7 @@
 
 # sent_id = 2
 1	There	there	PRON	EX	_	2	expl	2:expl	_
-2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
+2	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	5:det	_
 4	rising	rise	VERB	VBG	VerbForm=Ger	5	amod	5:amod	_
 5	possibility	possibility	NOUN	NN	Number=Sing	2	nsubj	2:nsubj	_

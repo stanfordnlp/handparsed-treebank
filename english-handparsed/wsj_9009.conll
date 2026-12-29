@@ -397,7 +397,7 @@
 13	world	world	NOUN	NN	Number=Sing	10	nmod	10:nmod:in	SpaceAfter=No
 14	,	,	PUNCT	,	_	6	punct	6:punct	_
 15	as	as	SCONJ	IN	_	16	dep	16:dep	_
-16	is	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	6:advcl	_
+16	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	6:advcl	_
 17	New	New	PROPN	NNP	Number=Sing	18	compound	18:compound	_
 18-19	Zealand's	_	_	_	_	_	_	_	SpaceAfter=No
 18	Zealand	Zealand	PROPN	NNP	Number=Sing	16	nsubj	16:nsubj	_
