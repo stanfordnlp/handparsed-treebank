@@ -131,3 +131,74 @@
                (IN in)
                (NP (DT a) (NN row))))))))))
 
+( (S
+   (PP
+     (IN After)
+     (NP (DT the) (JJ second) (NN injection)))
+   (, ,)
+   (NP (PRP$ my) (NN tongue))
+   (VP
+     (VBD was)
+     (ADJP
+       (ADJP (JJR number))
+       (PP
+         (IN than)
+         (NP (PRP$ my) (NN cheek)))))
+   (. .)))
+
+( (S
+   (NP (PRP$ My) (NNS ears))
+   (VP
+     (VBP are)
+     (VP
+       (VBG getting)
+       (ADJP (JJR number))
+       (PP
+         (IN by)
+         (NP (DT the) (NN minute)))))
+   (. .)))
+
+( (S
+   (NP (PRP$ My) (NNS toes))
+   (VP
+     (VBD grew)
+     (ADJP (JJR number) (CC and) (JJR number))
+     (SBAR
+       (IN as)
+       (S
+         (NP (PRP we))
+         (VP
+           (VBD waited)
+           (PP
+             (IN for)
+             (NP (DT the) (NN bus)))))))
+   (. .)))
+
+( (S
+   (NP (DT The) (NN dentist))
+   (VP
+     (VBD started)
+     (S
+       (VP
+         (VBG drilling)
+         (PP
+           (IN on)
+           (NP
+             (NP (DT the) (JJR number) (NN side))
+             (PP
+               (IN of)
+               (NP (PRP$ my) (NN mouth))))))))
+   (. .)))
+
+( (SBARQ
+   (WHNP
+     (WHNP (WDT Which))
+     (PP
+       (IN of)
+       (NP (PRP$ your) (NNS hands))))
+   (SQ
+     (VP
+       (VBZ feels)
+       (ADJP (JJR number))))
+   (. ?)))
+
