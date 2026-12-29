@@ -202,3 +202,51 @@
        (ADJP (JJR number))))
    (. ?)))
 
+( (S
+   (NP (NNP Mariner))
+   (VP
+     (VBD nibbled)
+     (PP
+       (IN on)
+       (NP
+         (NP (NNP Jennifer) (NNP Sh'reyan) (POS 's))
+         (NNS antennae)))
+     (SBAR
+       (IN until)
+       (S
+         (NP (PRP they))
+         (VP
+           (VBD went)
+           (ADJP (JJR number))))))
+   (. .)))
+
+( (S
+   (SBAR
+     (IN If)
+     (S
+       (NP (DT this) (NN foot))
+       (VP
+         (VBZ gets)
+         (ADJP (RB any) (JJR number)))))
+   (, ,)
+   (NP (PRP I))
+   (VP
+     (MD will)
+     (VP
+       (VB fall)
+       (PRT (RP over))))
+   (. .)))
+
+( (S
+   (NP (PRP I))
+   (ADVP (RB always))
+   (VP
+     (VBP feel)
+     (ADJP
+       (NP (DT a) (JJ little))
+       (JJR number))
+     (PP
+       (IN after)
+       (NP (DT a) (JJ long) (NN flight))))
+   (. .)))
+
